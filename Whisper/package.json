@@ -1,0 +1,16 @@
+{
+  "name": "whisper",
+  "version": "1.0.0",
+  "description": "",
+  "main": "transcribe.js",
+  "type": "module",
+  "scripts": {
+    "start": "node transcribe.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "fs": "^0.0.1-security",
+    "openai": "^4.0.0",
+    "python-shell": "^5.0.0"
+  }
+}
